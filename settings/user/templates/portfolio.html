@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Page</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:black;
+            color:#333;
+        }
+
+        header{
+            background:#222;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            margin-top:10px;
+        }
+
+        nav a{
+            color:black;
+            text-decoration:none;
+            margin:0 15px;
+            font-size:18px;
+        }
+
+        .hero{
+            height:80vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            background:red;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:50px;
+            margin-bottom:10px;
+        }
+
+        .hero p{
+            font-size:20px;
+        }
+
+        .btn{
+            margin-top:20px;
+            padding:12px 25px;
+            background:white;
+            color:#333;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+            text-decoration:none;
+        }
+
+        section{
+            padding:50px 20px;
+            text-align:center;
+        }
+
+        .about, .projects, .contact{
+            background:white;
+            margin:20px auto;
+            width:80%;
+            border-radius:10px;
+            padding:30px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .project-container{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            margin-top:20px;
+        }
+
+        .project-card{
+            background:#f9f9f9;
+            padding:20px;
+            width:250px;
+            border-radius:10px;
+            box-shadow:0 0 5px rgba(0,0,0,0.1);
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Hello, I'm Purnasai</h1>
+        <p>Web Developer | Python Programmer | Student</p>
+
+        <a href="#projects" class="btn">View Projects</a>
+    </div>
+
+    <section id="about">
+        <div class="about">
+            <h2>About Me</h2>
+            <br>
+            <p>
+                I am a passionate web developer interested in
+                HTML, CSS, JavaScript, Python, and Django.
+                I enjoy creating responsive and user-friendly websites.
+            </p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="projects">
+            <h2>My Projects</h2>
+
+            <div class="project-container">
+
+                <div class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>A responsive personal portfolio website.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Employee Management</h3>
+                    <p>Django project to manage employee records.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Weather App</h3>
+                    <p>Simple weather app using API integration.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact">
+            <h2>Contact Me</h2>
+            <br>
+
+            <p>Email: purnasai@example.com</p>
+            <p>Phone: +91 9876543210</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 My Portfolio | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
